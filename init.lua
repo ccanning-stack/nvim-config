@@ -5,6 +5,8 @@ vim.opt.mouse = "a"
 vim.g.mapleader = " "
 vim.g.maplocalleader = "\\"
 
+vim.keymap.set('i', 'jj', '<Esc>', { desc = 'Exit insert mode' })
+
 require("keymaps")
 
 local lazypath = vim.fn.stdpath("data") .. "/lazy/lazy.nvim"
